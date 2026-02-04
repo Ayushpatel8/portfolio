@@ -1,0 +1,6 @@
+Engine Oil,140,6
+Brake Pads,1200,28
+bearing,650,10
+Silencer,780,3
+gear,120,10
+clutch,12,1

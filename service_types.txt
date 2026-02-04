@@ -1,0 +1,8 @@
+General Service,3500,800
+Oil Change & Filters,1200,400
+Engine Work / Repair,8000,3000
+Brake Maintenance,1500,400
+Tyre & Wheel Alignment,800,200
+Battery Replacement,500,200
+Denting & Painting,4000,1500
+Washing & Cleaning,600,200

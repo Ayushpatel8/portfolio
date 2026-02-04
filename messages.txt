@@ -1,0 +1,3 @@
+ADMIN|C1764824181|08/12/2025|Thanks for your payment! Please visit again.
+ADMIN|C1764824181|08/12/2025|Thanks for your payment! Please visit again.
+ADMIN|C2|08/12/2025|It's a request to pay your bill till 12/12/2025.

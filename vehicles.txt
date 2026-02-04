@@ -1,0 +1,8 @@
+C2,gj/05/120,honda,splender,two wheeler
+C1756923723,gj05/kj/01950,activa 5g,5g,two wheeler
+C1756962413,GJ05/MK/9840,HONET,SB,TWO WHEELER
+C2,5656,activa,6g,2 wheeler
+C2,1950,honda,spelender,bike
+C1764824181,12/02/45,honda,splender,bike
+C1764824181,GJ052001,Maruti Suzuki,swift,Car
+C1764824181,gj05cm2010,Ola,s1,Bike
